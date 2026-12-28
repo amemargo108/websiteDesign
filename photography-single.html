@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4Y170LDCZL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-4Y170LDCZL');
+</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Stylesheets -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+  <!-- fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Texturina">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+  <!-- icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Photography</title>
+</head>
+
+
+<!--- Header --->
+<header class="text-center header-bg text-white py-5">
+  <div class="container">
+    <h1 class="headline display-4 fw-bold">Ame Margo Houston</h1>
+  </div>
+</header>
+
+<body>
+  <div class="page-wrapper">
+    <main class="content">
+      <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container-fluid">
+
+          <!-- Mobile dropdown -->
+          <button class="navbar-toggler" 
+            type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar" 
+            aria-expanded="false" 
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Collapsible Menu -->
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="portfolio.html">Portfolio</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle"
+                  href="photography.html"
+                  id="photoDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Photography
+                </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="people.html">People</a></li>
+                <li><a class="dropdown-item" href="places.html">Places</a></li>
+                <li><a class="dropdown-item" href="things.html">Things</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="bio.html">Bio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="mailto:junedogart@gmail.com">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+<!---Content --> 
+
+<section class="container py-5 art-detail">
+
+  <!-- Title -->
+  <div class="text-center mb-5">
+    <h1 class="title-text art-page-title" id="titleBody"></h1>
+  </div>
+
+  <!-- Image -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-8 col-md-10">
+      <img id="photo" src="" alt="" class="img-fluid rounded shadow-sm">
+    </div>
+  </div>
+
+  <!-- Back Button -->
+  <div class="text-center">
+    <a href="photography.html" class="btn btn-outline-dark px-4 py-2">
+      Back to Photography
+    </a>
+  </div>
+
+</section>
+  </main>
+  
+
+    
+
+<footer class="site-footer">
+  <div class="container text-center py-5">
+    <h4 class="footer-name mb-3">Ame Margo Houston</h4>
+    <div class="footer-socials mb-3">
+        <a href="mailto:junedogart@gmail.com"><span class="fa-solid fa-envelope footer-social"></span></a>
+        <a href="https://www.instagram.com/junedogart/"><span class="fab fa-instagram footer-social"></span></a>
+    </div>
+    <p class="footer-copy mb-0"> © 2025 Ame Margo Houston · All Rights Reserved </p>
+  </div>
+</footer>
+
+</body>
+
+
+<script>
+  const file = new URLSearchParams(window.location.search).get("file");
+  if (file) {
+    document.getElementById("photo").src =
+      "/images/photography/" + encodeURIComponent(file);
+  }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
